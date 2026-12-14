@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/MeatPiety",
+  "repository_id": "1381987612",
+  "workflow_path": ".github/workflows/android-github-release.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "49240655998",
+  "attempt": "1",
+  "created_at": "2026-12-14T08:04:07Z",
+  "conclusion": "success",
+  "target_sha": "edcbabb99f41fd34ecd6e331e5eb3d6270716a93",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 116007,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 116007,
+        "sha": "1827d77669656f0fc8144d6dfd8534acb4dacb2e"
+      }
+    ]
+  }
+}
