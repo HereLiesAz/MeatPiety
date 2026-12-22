@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/MeatPiety",
+  "repository_id": "1381987612",
+  "workflow_path": ".github/workflows/android-play-release.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "51116202257",
+  "attempt": "1",
+  "created_at": "2026-12-22T16:57:07Z",
+  "conclusion": "success",
+  "target_sha": "91e9162648e22310551988749eb0480b070ca737",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 167583,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 167583,
+        "sha": "1c328b1cf226c81f0fc9c17e5d484d100faee02b"
+      }
+    ]
+  }
+}
